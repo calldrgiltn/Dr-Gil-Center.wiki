@@ -88,4 +88,4 @@ Not all providers are the same. When searching for a clinic, consider these fact
 
 • Approach to patient education and ongoing care
 
-Don’t be afraid to ask questions during your initial consultation. Your comfort and trust are key. [_**Call Now**_](tel:+16157038084) to discuss your needs and take the next step toward personalized care.
+Don’t be afraid to ask questions during your initial consultation. Your comfort and trust are key. Call Now to discuss your needs and take the next step toward personalized care.
