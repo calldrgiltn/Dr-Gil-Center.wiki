@@ -1,6 +1,6 @@
 _**“Knee pain can result from osteoarthritis, sports injuries, tendon or ligament problems, bursitis, poor movement, or extra weight. Understanding the cause can support timely care and better mobility. If you experience persistent or worsening knee pain, a Knee Pain Specialist Franklin TN can evaluate your symptoms and recommend appropriate treatment to help you move comfortably and confidently.”**_
 
-<img width="2240" height="1260" alt="Knee-Pain-treatment_5_11zon" src="https://github.com/user-attachments/assets/f2d1df8b-6657-49cc-963e-4ebbbd33a3c0" />
+![alt](https://calldrgiltn.com/wp-content/uploads/2024/07/Knee-Pain-treatment.jpg)
 
 Knee pain can happen to anyone, no matter how old they are. It can affect athletes who are always on the move and older people who have trouble moving around every day. Knowing what causes knee problems can help you spot the signs early and get help. If you are having [_**Knee Pain Franklin TN**_](https://calldrgiltn.com/knee-pain-treatment/), learning about the usual causes is a big step in taking care of your movement and your life.
 
